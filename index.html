@@ -3,6 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
+    <link rel="icon" href="icon.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI Desktop Academy - វគ្គសិក្សាបង្កើតកម្មវិធីដោយប្រើ AI</title>
     <script src="https://cdn.tailwindcss.com"></script>
@@ -83,7 +84,8 @@
             </div>
             <div class="glass-card p-5 rounded-2xl">
                 <div class="text-blue-400 font-semibold mb-1 text-sm sm:text-base">⚡ AI-Powered Workflow</div>
-                <p class="text-xs sm:text-sm text-slate-400">ប្រើប្រាស់ AI ជំនាន់ចុងក្រោយដើម្បីជួយសរសេរកូដ និងដោះស្រាយ Error</p>
+                <p class="text-xs sm:text-sm text-slate-400">ប្រើប្រាស់ AI ជំនាន់ចុងក្រោយដើម្បីជួយសរសេរកូដ និងដោះស្រាយ
+                    Error</p>
             </div>
             <div class="glass-card p-5 rounded-2xl">
                 <div class="text-indigo-400 font-semibold mb-1 text-sm sm:text-base">💻 Desktop Platforms</div>
@@ -93,8 +95,7 @@
 
         <form id="registerForm"
             class="w-full max-w-md glass-card p-2 rounded-2xl flex flex-col sm:flex-row items-center gap-2 glow-effect">
-            <input id="userInput" type="tel" required 
-                pattern="^[0][1-9][0-9]{7,8}$"
+            <input id="userInput" type="tel" required pattern="^[0][1-9][0-9]{7,8}$"
                 title="សូមបញ្ចូលលេខទូរស័ព្ទឱ្យបានត្រឹមត្រូវ (ឧទាហរណ៍៖ 060445400)"
                 placeholder="បញ្ចូលលេខទូរស័ព្ទដែលមាន Telegram..."
                 class="w-full bg-transparent text-white px-4 py-3 rounded-xl focus:outline-none placeholder:text-slate-500 text-sm">
@@ -125,7 +126,7 @@
 
     <script>
         document.getElementById('registerForm').addEventListener('submit', function (e) {
-            e.preventDefault(); 
+            e.preventDefault();
 
             const contactInfo = document.getElementById('userInput').value.trim();
 
@@ -175,7 +176,7 @@
                             background: '#1e293b',
                             color: '#f8fafc'
                         });
-                        document.getElementById('userInput').value = ''; 
+                        document.getElementById('userInput').value = '';
                     } else {
                         alert('មានបញ្ហាជាមួយ Telegram Bot Setup!');
                     }
